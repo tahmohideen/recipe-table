@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 300px; margin: 0; padding: 14px; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f1d1a; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  #status { min-height: 36px; margin-bottom: 10px; }
+  #status.err { color: #a3361f; }
+  .row { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+  label { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+  button { font: inherit; padding: 5px 10px; border: 1px solid #cfc8b8; border-radius: 6px; background: #fff; cursor: pointer; }
+  button:hover { background: #f3efe4; }
+  #nano { display: none; background: #f6f9f2; border: 1px solid #cfe0c8; border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; font-size: 12px; }
+  #nano button { margin-top: 6px; }
+  a { color: #3c7a3a; font-size: 12px; }
+  .hint { color: #6d675c; font-size: 11.5px; }
+</style>
+</head>
+<body>
+  <h1>Recipe Table</h1>
+  <div id="status">Reading page…</div>
+  <div id="nano">
+    <div id="nanoText">This browser can run a free on-device AI model for more accurate tables. It's a one-time download, then it works offline.</div>
+    <button id="nanoBtn">Enable on-device AI</button>
+  </div>
+  <div class="row">
+    <span>Structure:</span>
+    <label><input type="radio" name="mode" value="builtin"> Built-in</label>
+    <label title="Free AI model built into desktop Chrome, if your browser has it. Experimental."><input type="radio" name="mode" value="auto"> On-device AI</label>
+    <label title="Uses your Anthropic API key (Settings)"><input type="radio" name="mode" value="claude"> Claude API</label>
+  </div>
+  <div class="row">
+    <button id="run">Re-run</button>
+    <a href="#" id="opts">Settings</a>
+  </div>
+  <script src="tabulate.js"></script>
+  <script src="nano.js"></script>
+  <script src="claude.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

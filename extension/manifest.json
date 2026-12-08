@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Recipe Table",
+  "version": "1.0.0",
+  "description": "Turns a recipe page into a Cooking-for-Engineers style tabular diagram: ingredients on the left, steps branching right.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://api.anthropic.com/*"],
+  "action": {
+    "default_title": "Tabulate this recipe",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "Tabulate the recipe on this page"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": { "id": "recipe-table@local", "strict_min_version": "115.0" }
+  }
+}

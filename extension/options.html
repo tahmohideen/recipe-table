@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Recipe Table settings</title>
+<style>
+  body { max-width: 520px; margin: 32px auto; padding: 0 16px; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f1d1a; }
+  label { display: block; font-weight: 600; margin: 16px 0 4px; }
+  input { width: 100%; box-sizing: border-box; padding: 7px 9px; font: inherit; border: 1px solid #cfc8b8; border-radius: 6px; }
+  p.help { color: #6d675c; font-size: 12.5px; margin: 4px 0 0; }
+  button { margin-top: 18px; font: inherit; padding: 6px 14px; border: 1px solid #3c7a3a; background: #3c7a3a; color: #fff; border-radius: 6px; cursor: pointer; }
+  #saved { margin-left: 10px; color: #3c7a3a; }
+</style>
+</head>
+<body>
+  <h2>Recipe Table settings</h2>
+  <p>The built-in parser needs nothing. Claude mode sends the recipe text to the Anthropic API for a more accurate tree, using your own key.</p>
+  <label for="key">Anthropic API key</label>
+  <input id="key" type="password" placeholder="sk-ant-..." autocomplete="off">
+  <p class="help">Stored only in this browser's extension storage.</p>
+  <label for="model">Model</label>
+  <input id="model" placeholder="claude-haiku-5-5">
+  <p class="help">Leave blank for the default.</p>
+  <button id="save">Save</button><span id="saved"></span>
+  <script src="options.js"></script>
+</body>
+</html>

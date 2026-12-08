@@ -1,0 +1,6 @@
+recipe-scrapers/
+dev/extracted.json
+dev/gold_en.json
+node_modules/
+.DS_Store
+*.log
